@@ -34,8 +34,8 @@ import {
 } from "lucide-react";
 import { useRef, useState, type FormEvent } from "react";
 
-import officialLogo from "@/assets/rehas-official-logo.png.asset.json";
-import ceoPortrait from "@/assets/rehas-ceo-portrait.png.asset.json";
+import officialLogo from "@/assets/rehas-official-logo.png";
+import ceoPortrait from "@/assets/rehas-ceo-portrait.png";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
