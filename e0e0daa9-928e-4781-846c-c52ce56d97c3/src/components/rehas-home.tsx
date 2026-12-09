@@ -176,6 +176,7 @@ function CohortPreview() {
           detail: "Role-based SME assessment",
           meta: "LLM engineering · Applied workflows",
         };
+  
 
   return (
     <motion.div
