@@ -543,7 +543,7 @@ export function RehasHome() {
               <div className="grid gap-8 p-7 sm:p-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-14">
                 <div className="flex items-center gap-5">
                   <img
-                    src={ceoPortrait.url}
+                    src={ceoPortrait}
                     alt="S. Harishankar, Chief Executive Officer of Rehas Technologies"
                     className="size-14 shrink-0 rounded-full object-cover ring-1 ring-ink-border"
                   />
@@ -628,7 +628,7 @@ export function RehasHome() {
               const Icon = vertical.icon;
               return (
                 <motion.article
-                  key={vertical.title}
+                  key={vertical.title} 
                   initial={reduceMotion ? false : "hidden"}
                   whileInView="visible"
                   viewport={{ once: true, amount: 0.16 }}
