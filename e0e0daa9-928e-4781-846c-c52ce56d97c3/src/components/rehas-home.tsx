@@ -156,7 +156,7 @@ function LearnMoreLink({ href, children }: { href: string; children: string }) {
 }
 
 function BrandLogo({ lazy = false }: { lazy?: boolean }) {
-  return <img src={officialLogo.url} alt="RHS — Rehas Technologies" width={593} height={199} loading={lazy ? "lazy" : "eager"} fetchPriority={lazy ? "auto" : "high"} className="h-8 w-auto object-contain sm:h-9" />;
+  return <img src={officialLogo} alt="RHS — Rehas Technologies" width={593} height={199} loading={lazy ? "lazy" : "eager"} fetchPriority={lazy ? "auto" : "high"} className="h-8 w-auto object-contain sm:h-9" />;
 }
 
 function CohortPreview() {
